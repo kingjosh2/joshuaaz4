@@ -1,0 +1,369 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+
+.top-nav {
+    background-image: url('joshua 10.jpg');
+    padding: 200px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.middle-nav {
+    background-color: #0d0d1f;
+    padding: 180px; 
+    position: relative;
+    bottom: 43px;
+}
+
+.bottom-nav {
+    background-color: #111127;  
+    padding: 170px;
+    position: relative;
+    bottom: 50px;
+}
+
+address {
+    position: relative;
+    bottom: 70px;
+    left: 120px;
+    color: #fff;
+}
+
+h1 {
+    position: absolute;
+    top: 50px;
+    left: 30px;
+    color: #fff;
+}
+
+code {
+    position: relative;
+    bottom: 30px;
+    left: 40px;
+}
+
+a {
+    position: relative;
+    bottom: 170px;
+    left: 110px;
+    text-decoration: none;
+    color: #fff;
+}
+
+a:hover {
+    color: #f95151;
+}
+
+img {
+
+    border-radius: 80px;
+    width: 100px;
+    position: absolute;
+    top: 120px;
+    left: 580px;
+}
+
+#img2 {
+    position: relative;
+    bottom: 1080px;
+    right: 410px;
+}
+
+h2 {
+    font-size: 30px;
+    color: #f95151;
+    position: relative;
+    right: 200px;
+    top: 30px;
+}
+
+h3 {
+    position: relative;
+    bottom: 170px;
+    left: 540px;
+    color: #fff;
+    font-size: 18px;
+}
+
+h4 {
+    position: relative;
+    bottom: 110px;
+    color: #f95151;
+    left: 120px;
+}
+
+h5 {
+    position: relative;
+    bottom: 100px;
+    left: 120px;
+    font-size: 24px;
+    color: #fff;
+}
+
+h6 {
+    position: relative;
+    bottom: 70px;
+    left: 120px;
+    font-size: 13px;
+    color: #fff;
+}
+
+hr {
+    position: relative;
+    bottom: 90px;
+    left: 120px;
+    height: 1px;
+    background-color: #f95151;
+    border-color: #f95151;
+    width: 40px;
+}
+
+#bottom-line2 {
+    position: relative;
+    bottom: 250px;
+    left: 1050px;
+}
+
+#bottom-line1 {
+    position: relative;
+    bottom: 100px;
+    left: 3px;
+    color: #f95151;
+}
+
+#bottom-line3 {
+    position: relative;
+    margin-left: 932px;
+    bottom: 150px;
+}
+
+span {
+    position: relative;
+    bottom: 234px;
+    left: 1020px;
+    font-size: 25px;
+    color: gray;
+}
+
+.highlight {
+    position: absolute;
+    top: 50px;
+    margin-left: 170px;
+    font-size: 30px;
+}
+
+.bottom-line {
+    position: relative;
+    bottom: 60px;
+    height: 1px;
+    background-color: #fff;
+    border-color: #fff;
+    width: 40px;
+    left: 30px;
+}
+
+p {
+    position: relative;
+    bottom: 70px;
+    left: 80px;
+    color: #fff;
+    font-size: 15px;
+}
+
+
+button {
+    position: relative;
+    bottom: 170px;
+    width: 100px;
+    right: 90px;
+    color: #f95151;
+    border-color: #f95151;
+    background: #33333395;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-default {
+    position: relative;
+    top: -40px;
+    left: 115px;
+    border: none;
+    width: 140px;
+    height: 40px;
+    color: #fff;
+    background: #f95151;
+    cursor: pointer;
+}
+
+article {
+    position: relative;
+    bottom: 105px;
+    font-size: 20px;
+    color: #fff;
+
+} 
+
+section {
+    position: relative;
+    bottom: 110px;
+    color: #f95151;
+}
+
+header {
+    font-size: 20px;
+    position: relative;
+    bottom: 10px;
+}
+
+.navbar {
+    position: relative;
+    bottom: 280px;
+    left: 150px;
+    color: #fff;
+    padding: 10px 20px;
+}
+
+.style1 {
+    position: relative;
+    bottom: 77px;
+    left: 310px;
+    font-size: 20px;
+    color: #fff;
+}
+
+#style1 {
+    position: relative;
+    bottom: 94px;
+    left: 310px;
+    font-size: 20px;
+    color: #fff;
+    
+}
+
+.style2 {
+    position: relative;
+    bottom: 195px;
+    left: 730px;
+    font-size: 19px;
+    color: #fff;
+}
+
+#style2 {
+    position: relative;
+    bottom: 205px;
+    left: 730px;
+    font-size: 15px;
+    color: #fff;
+    background-color:rgb(red, green, blue);
+}
+
+.footer {
+    background-color: #222;
+    color: #234;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+@media screen and (max-width: 767px) {
+  * {
+    display: block;
+    margin: 5px 0;
+  }
+}
+
+
+/* just added this code to it of recent 
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.skills, .portfolio-gallery, .testimonials, .contact-section {
+    padding: 40px;
+    background-color: #fff;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    background: crimson;
+    color: white;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    width: 30%;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.testimonials blockquote {
+    font-style: italic;
+    margin: 20px 0;
+    padding: 10px;
+    border-left: 5px solid crimson;
+    background-color: #f9f9f9;
+}
+
+.contact-section form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-section input,
+.contact-section textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.contact-section button {
+    background-color: crimson;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.main-footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+}
+
+.social-icons a {
+    margin: 0 10px;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
